@@ -1,0 +1,6 @@
+Enterprice RAG System providessingle chat interface for enterprice documemnts
+# Files are uplaoded to Amazon S#, process into searchable chunks, embedded with Amazon Bedrock Titan, indexed in Pinecone
+# LangGraph workflow receives relevant context and Amazon Nova Lite(MultiModel) to conmpose answers and apply guardrailes.
+# PostgresSQL stores chat history and app records,
+# Human in the loop, approval queue.
+# GlassFlow Rius for observability for operations.
